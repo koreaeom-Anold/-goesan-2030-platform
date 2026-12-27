@@ -1,12 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko" class="g-locked">
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
-<meta name="googlebot" content="noindex, nofollow">
-<script id="report-lock-early">(function(){try{if(sessionStorage.getItem('goesan_2030_auth_v108')==='1'){document.documentElement.classList.remove('g-locked');}}catch(e){}})();</script>
-<title>괴산 달빛물길 군수님 보고용 완본 v10.8 — 18쪽</title>
+<title>괴산 달빛물길 군수님 보고용 완본 v10.9 — 18쪽</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -106,7 +103,7 @@ h2.t.f23{ font-size:23pt; } h2.t.f22{ font-size:22pt; } h2.t.f225{ font-size:22.
 .dark .lab{ color:var(--gold); }
 .sm{ font-size:9pt; line-height:1.5; }
 .note{ font-size:7.9pt; color:var(--muted); line-height:1.5; }
-/* v10.8 — P.8 정돈 유지: 요약 식 한 줄 · 보조 설명 · 스캔 가능한 각주 블록 */
+/* v10.9 — P.8 정돈 유지: 요약 식 한 줄 · 보조 설명 · 스캔 가능한 각주 블록 */
 .eqline{ display:flex; flex-wrap:wrap; align-items:center; gap:.6mm 2.4mm; margin-top:1.8mm; font-size:10.2pt; font-weight:800; color:var(--navy); line-height:1.35; }
 .eqline .op{ color:var(--gold-d); font-weight:800; padding:0 .6mm; }
 .eqline .sub{ font-size:7.8pt; font-weight:700; color:var(--muted); }
@@ -171,7 +168,7 @@ table.h td.k{ font-weight:700; color:var(--navy); }
 .dark table.h td.k{ color:#FFFFFF; }
 .dark table.h tr:last-child td{ border-bottom-color:rgba(255,255,255,.22); }
 table.h.xs{ font-size:8.1pt; } table.h.xs td{ padding:1.4mm 2.2mm; } table.h.xs thead th{ padding:1.4mm 2.2mm; font-size:7.6pt; }
-table.h.xs.p14tbl td, table.h.xs.p14tbl thead th{ padding-top:.9mm; padding-bottom:.9mm; }
+table.h.xs.p14tbl td, table.h.xs.p14tbl thead th{ padding-top:.65mm; padding-bottom:.65mm; }
 table.h.lg{ font-size:9pt; } table.h.lg td{ padding:2.2mm 2.6mm; }
 
 /* footer & misc */
@@ -224,7 +221,7 @@ table.h.lg{ font-size:9pt; } table.h.lg td{ padding:2.2mm 2.6mm; }
 .tli.up .stem{ top:46mm; height:4.8mm; }
 .tli.dn .stem{ top:54.4mm; height:4.6mm; }
 .tli .dot{ position:absolute; left:50%; top:50.4mm; width:3.8mm; height:3.8mm; margin-left:-1.9mm; border-radius:50%; background:var(--acc); border:1.2px solid #fff; box-shadow:0 0 0 2px rgba(255,255,255,.12); }
-/* ===== v10.8 단독 보고서(report.html) — 상단 툴바 · 인쇄 ===== */
+/* ===== v10.9 단독 보고서(report.html) — 상단 툴바 · 인쇄 ===== */
 html{ background:#D8D4CA; }
 body{ margin:0; padding:0 0 26px; }
 .rpt-bar{ position:sticky; top:0; z-index:900; display:flex; align-items:center; justify-content:space-between; gap:12px;
@@ -256,110 +253,10 @@ body{ margin:0; padding:0 0 26px; }
   .rpt-pages .page:last-child{ break-after:auto; page-break-after:auto; }
 }
 </style>
-<style id="report-lock-gate-css">
-/* ===== 관계자 열람 전용 잠금 게이트 ===== */
-html.g-locked, html.g-locked body{ height:100%; overflow:hidden !important; }
-html.g-locked body > *:not(#report-lock-gate):not(#report-lock-btn){ display:none !important; }
-html:not(.g-locked) #report-lock-gate{ display:none !important; }
-html.g-locked #report-lock-btn{ display:none !important; }
-#report-lock-gate{
-  position:fixed; inset:0; z-index:999999;
-  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:22px;
-  padding:28px 18px; overflow-y:auto;
-  background:radial-gradient(1100px 680px at 50% -8%, #24496F 0%, #152A42 48%, #0A1626 100%);
-  color:#F3F0E6;
-  font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  font-size:16px; line-height:1.5; -webkit-font-smoothing:antialiased; text-align:center;
-}
-#report-lock-gate .rlg-card{
-  position:relative; width:min(452px,100%); padding:40px 36px 30px; border-radius:24px;
-  background:linear-gradient(180deg, rgba(32,62,92,.94) 0%, rgba(15,31,51,.97) 100%);
-  border:1px solid rgba(184,147,82,.46);
-  box-shadow:0 34px 90px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.07);
-  text-align:center;
-}
-#report-lock-gate .rlg-card::before{
-  content:""; position:absolute; left:36px; right:36px; top:0; height:3px; border-radius:0 0 3px 3px;
-  background:linear-gradient(90deg, rgba(217,190,138,0), #D9BE8A 35%, #F3E3BC 50%, #D9BE8A 65%, rgba(217,190,138,0));
-}
-#report-lock-gate .rlg-emblem{
-  width:64px; height:64px; margin:0 auto 18px; border-radius:50%;
-  display:flex; align-items:center; justify-content:center; color:#F3D9A6;
-  background:radial-gradient(circle at 50% 35%, rgba(217,190,138,.24), rgba(217,190,138,.06) 70%);
-  border:1px solid rgba(217,190,138,.5); box-shadow:0 0 0 6px rgba(217,190,138,.07);
-}
-#report-lock-gate .rlg-kicker{ margin:0 0 10px; font-size:11px; font-weight:700; letter-spacing:.22em; color:#C9A45C; }
-#report-lock-gate .rlg-title{ margin:0; font-size:22px; line-height:1.4; font-weight:800; letter-spacing:-.01em; color:#FFFFFF; word-break:keep-all; }
-#report-lock-gate .rlg-sub{ margin:8px 0 0; font-size:13.5px; font-weight:500; letter-spacing:.04em; color:#B9C8DA; }
-#report-lock-gate .rlg-rule{ width:44px; height:1px; margin:22px auto 24px; background:linear-gradient(90deg, rgba(217,190,138,0), #D9BE8A, rgba(217,190,138,0)); }
-#report-lock-gate .rlg-form{ margin:0; }
-#report-lock-gate .rlg-sr{ position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0; }
-#report-lock-gate .rlg-input{
-  display:block; width:100%; height:56px; padding:0 16px; border-radius:14px;
-  border:1.5px solid rgba(217,190,138,.36); background:rgba(8,18,32,.62); color:#FFFFFF;
-  font-family:inherit; font-size:22px; font-weight:700; letter-spacing:.32em; text-align:center;
-  outline:none; caret-color:#D9BE8A; transition:border-color .16s, box-shadow .16s, background .16s;
-}
-#report-lock-gate .rlg-input::placeholder{ font-size:15px; font-weight:500; letter-spacing:.02em; color:#7F93AB; }
-#report-lock-gate .rlg-input:focus{ border-color:#D9BE8A; background:rgba(8,18,32,.82); box-shadow:0 0 0 4px rgba(217,190,138,.16); }
-#report-lock-gate .rlg-err{ margin:10px 0 0; font-size:13.5px; font-weight:600; color:#FFB4AB; }
-#report-lock-gate .rlg-err[hidden]{ display:none; }
-#report-lock-gate .rlg-btn{
-  display:block; width:100%; height:54px; margin-top:14px; border:0; border-radius:14px;
-  background:linear-gradient(135deg,#E8D3A4 0%,#C9A45C 55%,#B89352 100%); color:#1B1407;
-  font-family:inherit; font-size:16.5px; font-weight:800; letter-spacing:.02em; cursor:pointer;
-  box-shadow:0 10px 24px rgba(0,0,0,.28); transition:filter .16s, transform .06s;
-}
-#report-lock-gate .rlg-btn:hover{ filter:brightness(1.05); }
-#report-lock-gate .rlg-btn:active{ transform:translateY(1px); }
-#report-lock-gate .rlg-btn:focus-visible{ outline:3px solid #F3E3BC; outline-offset:2px; }
-#report-lock-gate .rlg-note{ margin:20px 0 0; font-size:12.5px; line-height:1.65; color:#8FA3BA; }
-#report-lock-gate .rlg-foot{ margin:0; font-size:11.5px; letter-spacing:.02em; color:#7C90A8; text-align:center; }
-#report-lock-gate .rlg-card.rlg-shake{ animation:rlgShake .34s ease; }
-@keyframes rlgShake{ 0%,100%{transform:translateX(0)} 20%{transform:translateX(-7px)} 40%{transform:translateX(6px)} 60%{transform:translateX(-4px)} 80%{transform:translateX(3px)} }
-@media (max-width:480px){ #report-lock-gate .rlg-card{ padding:34px 22px 26px; border-radius:20px; } #report-lock-gate .rlg-title{ font-size:19.5px; } }
-@media (prefers-reduced-motion:reduce){ #report-lock-gate .rlg-card.rlg-shake{ animation:none; } }
-#report-lock-btn{
-  position:fixed; right:14px; bottom:calc(84px + env(safe-area-inset-bottom,0px)); z-index:9000;
-  display:inline-flex; align-items:center; gap:6px; height:38px; padding:0 13px 0 11px;
-  border-radius:999px; border:1px solid rgba(184,147,82,.55); background:rgba(15,31,51,.92); color:#F3EBD9;
-  font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;
-  font-size:12.5px; font-weight:700; letter-spacing:.02em; cursor:pointer;
-  box-shadow:0 8px 22px rgba(15,31,51,.28); backdrop-filter:blur(8px); -webkit-backdrop-filter:blur(8px);
-}
-#report-lock-btn:hover{ background:#1E3A57; }
-#report-lock-btn:focus-visible{ outline:3px solid #D9BE8A; outline-offset:2px; }
-@media (min-width:861px){ #report-lock-btn{ bottom:18px; } }
-@media print{ #report-lock-btn{ display:none !important; } }
-</style>
 </head>
 <body class="rpt-body">
-<!-- 관계자 열람 전용 잠금 게이트 -->
-<div id="report-lock-gate" role="dialog" aria-modal="true" aria-labelledby="rlgTitle" aria-describedby="rlgSub">
-  <div class="rlg-card">
-    <div class="rlg-emblem" aria-hidden="true">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/><circle cx="12" cy="15.2" r="1.4" fill="currentColor" stroke="none"/><path d="M12 16.4v1.9"/></svg>
-    </div>
-    <p class="rlg-kicker">GOESAN 2030 · REPORT ACCESS</p>
-    <h1 class="rlg-title" id="rlgTitle">괴산 2030 미래혁신 통합 플랫폼</h1>
-    <p class="rlg-sub" id="rlgSub">관계자 열람 전용 · 군수님 보고용</p>
-    <div class="rlg-rule" aria-hidden="true"></div>
-    <form class="rlg-form" id="rlgForm" autocomplete="off" novalidate>
-      <label class="rlg-sr" for="rlgInput">열람 비밀번호</label>
-      <input class="rlg-input" id="rlgInput" name="rlg-pw" type="password" inputmode="numeric" pattern="[0-9]*" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="비밀번호" maxlength="32" aria-describedby="rlgErr">
-      <p class="rlg-err" id="rlgErr" role="alert" aria-live="assertive" hidden>비밀번호가 올바르지 않습니다.</p>
-      <button class="rlg-btn" id="rlgSubmit" type="submit">열람하기</button>
-    </form>
-    <p class="rlg-note">이 화면은 관계자 열람 전용입니다.<br>브라우저나 탭을 닫으면 자동으로 다시 잠깁니다.</p>
-  </div>
-  <p class="rlg-foot">2026. 12. 27. · 주식회사 플랜컴퍼니</p>
-</div>
-<button id="report-lock-btn" type="button" aria-label="다시 잠금" title="다시 잠금 (세션 종료)">
-  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V7.8a4 4 0 0 1 8 0v2.7"/></svg>
-  <span>잠금</span>
-</button>
 <header class="rpt-bar">
-  <div class="rpt-title"><b>군수님 보고용 완본 v10.8</b><span>괴산 달빛물길 · 18쪽 · 검토안</span></div>
+  <div class="rpt-title"><b>군수님 보고용 완본 v10.9</b><span>괴산 달빛물길 · 18쪽 · 검토안</span></div>
   <div class="rpt-actions">
     <a class="rpt-btn rpt-btn--ghost" href="../index.html">← 홈으로</a>
     <button class="rpt-btn rpt-btn--gold" id="rptPrint" type="button">인쇄 / PDF 저장</button>
@@ -371,7 +268,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
 <section class="page dark cover">
   <img class="bg" src="./v10_7_tower_B_bridge_hero.jpg" alt="">
   <div class="shade"></div>
-  <div class="ck"><b class="vtag">군수님 보고용 완본 · v10.8</b><span>군수님 보고용 · 검토안 · 2026. 12. 27</span></div>
+  <div class="ck"><b class="vtag">군수님 보고용 완본 · v10.9</b><span>군수님 보고용 · 검토안 · 2026. 12. 27</span></div>
   <div class="ctag">군수님 보고용 · 검토안</div>
   <div class="cttl">
     <div class="cen">GOESAN CHILSEONG · MOONLIGHT WATERWAY</div>
@@ -393,12 +290,12 @@ html.g-locked #report-lock-btn{ display:none !important; }
     <div class="kg">
       <div class="k">바루봉 전망타워 [제안]</div>
       <div class="v">50~55<small>m</small></div>
-      <div class="d">표준형 · 일몰~22시 · 달천변 데크 산책로</div>
+      <div class="d">바루봉 아래 새 수전교 앞 · 표준형 · 일몰~22시 · 달천변 데크 산책로</div>
     </div>
     <div class="kg">
       <div class="k">2단계 광역 비전 표고차 [추정]</div>
-      <div class="v gold">약 646 · 765<small>m</small></div>
-      <div class="d">비학산 약 646m · 군자산 약 765m [추정] · 바루봉 183m 기준</div>
+      <div class="v gold">약 717 · 836<small>m</small></div>
+      <div class="d">비학산 약 717m · 군자산 약 836m [추정] · 새 수전교 부근 약 112m 기준(지도 표고, 측량 전)</div>
     </div>
   </div>
   <div class="cnote">※ 본 표지 이미지는 예상 조감도 (설계 전 구상안)이며 실제 지형과 다릅니다 — B안 · 괴산 레드&amp;빛 타워.</div>
@@ -432,6 +329,9 @@ html.g-locked #report-lock-btn{ display:none !important; }
   <!-- lake -->
   <path d="M150,250 Q200,245 250,249 T350,249 T432,249 L432,262 Q350,268 250,264 T150,262 Z" fill="#7EC9BC" opacity=".78"/>
   <text x="236" y="241" font-size="12.5" font-weight="700" fill="#127668" text-anchor="middle">괴산호 (댐 위)</text>
+  <!-- L2 연결 점선 (라벨·수전교 박스 뒤에 그려 글자 위를 지나지 않게 한다) -->
+  <line x1="548" y1="120" x2="548" y2="236" stroke="#C9A45C" stroke-width="1.4" stroke-dasharray="5 4"/>
+  <circle cx="548" cy="236" r="5" fill="#C9A45C" stroke="#FFFFFF" stroke-width="1.6"/>
   <!-- 수전교 -->
   <rect x="428" y="238" width="56" height="4" rx="1.5" fill="#0F1F33"/>
   <rect x="440" y="242" width="3" height="12" fill="#0F1F33"/><rect x="468" y="242" width="3" height="12" fill="#0F1F33"/>
@@ -461,8 +361,6 @@ html.g-locked #report-lock-btn{ display:none !important; }
   <text x="386" y="66" font-size="24" font-weight="800" fill="#E6CF9C">약 140~180억 원 [추정]</text>
   <text x="386" y="87" font-size="11.2" fill="#C9D5E4">확장안 전체 · 그중 1단계 120~146 · 서안 22~34는 별도</text>
   <text x="386" y="105" font-size="11.2" fill="#C9D5E4">바루봉 타워 50~55m · 달천변 데크 · 2031 개장 목표 [추정]</text>
-  <line x1="548" y1="120" x2="548" y2="236" stroke="#C9A45C" stroke-width="1.4" stroke-dasharray="5 4"/>
-  <circle cx="548" cy="236" r="5" fill="#C9A45C" stroke="#FFFFFF" stroke-width="1.6"/>
   <!-- L3 -->
   <rect x="736" y="112" width="368" height="92" rx="9" fill="#FFFFFF" stroke="#0F1F33" stroke-width="1.5"/>
   <text x="752" y="133" font-size="12.8" font-weight="800" fill="#0F1F33">L3 · 2단계 광역 비전 <tspan fill="#96773A">(Gate 후)</tspan></text>
@@ -472,7 +370,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
   <text x="752" y="199" font-size="11.2" fill="#55606E">→ 2032년 이후 판단 [추정] · 1단계 운영 1년 실적 확인 뒤</text>
   <line x1="880" y1="112" x2="870" y2="70" stroke="#0F1F33" stroke-width="1.3" stroke-dasharray="4 4"/>
   <!-- elevation note -->
-  <text x="14" y="330" font-size="12.5" font-weight="700" fill="#96773A">표고차 — 비학산 약 646m · 군자산 약 765m [추정] (바루봉 정상 183m 기준)</text>
+  <text x="14" y="330" font-size="12.5" font-weight="700" fill="#96773A">표고차 — 비학산 약 717m · 군자산 약 836m [추정] · 새 수전교 부근 약 112m 기준(지도 표고, 측량 전)</text>
   <text x="14" y="345" font-size="10.8" fill="#6C7684">새 부지(외사리 108-9 일원, 새 수전교 바로 위) 표고·지형은 측량·설계 확인 필요 · 거리 기준 = 외사리 108-9 일원(새 수전교 바로 위) · 지도 좌표 기준(측량 전) · *532봉 명칭 확인 필요</text>
 </svg>
 </div>
@@ -672,7 +570,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
     <div class="cap" style="margin-top:1mm;"><div class="t" style="font-size:7pt;">괴산호 굽이 — <span>실제 현장 사진 · 한국관광공사 · 공공누리(출처 표시)</span></div></div>
   </div>
 </div>
-<div class="note mt1" style="margin-top:.6mm;">※ 바루봉 타워의 주 조망은 달천·야간 경관 — 새 수전교 바로 위(외사리 108-9 일원)는 교량 직결로 관문·도보 접근성이 크게 개선되고, 하천·교량 인접 특성상 가시권 시뮬레이션·홍수위 조건을 설계 단계에서 확인합니다. 2028년분 투자계획은 2027년 6월 30일까지 냅니다 — 기존 47억 사업은 조정이 되면 둘째 해분 25억(01+07)을, 어려우면 첫해분 22억(04+06)을 담고 나머지는 2029년으로 옮깁니다 [추정]. 시범 연출(2028년 여름)의 비용과 재원은 기본구상 용역에서 정함 [확인 필요].</div>
+<div class="note mt1" style="margin-top:.6mm;">※ 바루봉 타워의 주 조망은 달천·야간 경관 — 새 수전교 바로 위(외사리 108-9 일원)는 교량 직결로 관문·도보 접근성이 크게 개선되고, 하천·교량 인접 특성상 가시권 시뮬레이션·홍수위 조건을 설계 단계에서 확인합니다 — 타워 꼭대기 약 162~167m로 바루봉 183m보다 낮아, 괴산호와 군자산 쪽은 바루봉과 댐에 가릴 수 있어 시뮬레이션으로 확인합니다 [추정]. 2028년분 투자계획은 2027년 6월 30일까지 냅니다 — 기존 47억 사업은 조정이 되면 둘째 해분 25억(01+07)을, 어려우면 첫해분 22억(04+06)을 담고 나머지는 2029년으로 옮깁니다 [추정]. 시범 연출(2028년 여름)의 비용과 재원은 기본구상 용역에서 정함 [확인 필요].</div>
 
   </div>
   <div class="foot"><span>(주)플랜컴퍼니 · 2026. 12. 27 · 군수님 보고용 · 검토안</span><span class="pn">04 / 18</span></div>
@@ -725,13 +623,13 @@ html.g-locked #report-lock-btn{ display:none !important; }
   </div>
 </div>
 
-<div class="row" style="margin-top:3.6mm;gap:3.6mm;">
+<div class="row" style="margin-top:2.8mm;gap:3.6mm;">
   <div class="c tint" style="flex:1;padding:3.2mm 4.4mm;"><div class="tx"><b>괴산 전체 방문객 1,161.7만 명</b> (2025) · <b>생활인구 335만 명</b> · <b>2025 축제 방문 약 67만 명</b>(빨간맛 23.5 · 고추 31.1 · 김장 12.3만) — 괴산의 붉은색은 이미 팔리는 브랜드입니다.</div></div>
 </div>
-<div class="c tint" style="margin-top:3.6mm;padding:2.8mm 4.6mm;">
-  <div class="tx" style="font-size:9.6pt;"><b>선택은 하나</b> — A안(미선나무꽃) · B안(괴산 레드&amp;빛) · C안(느티나무 에코) 중 한 가지를 고르거나, 설계 단계에서 결합을 검토합니다. 3개 안 모두 <b>50~55m 표준형</b>이며, 세 안의 공사비 차이는 기본구상 용역에서 비교합니다. 지난 4년의 상징을 이어 <b>민선 9기에 설계를 마치는 대표 랜드마크</b>입니다.</div>
+<div class="c tint" style="margin-top:2.6mm;padding:2.6mm 4.6mm;">
+  <div class="tx" style="font-size:9.6pt;"><b>선택은 하나</b> — A안(미선나무꽃) · B안(괴산 레드&amp;빛) · C안(느티나무 에코) 중 한 가지를 고르거나, 설계 단계에서 결합을 검토합니다. 3개 안 모두 <b>바루봉 아래 새 수전교 앞</b>에 서는 <b>50~55m 표준형</b>이며, 세 안의 공사비 차이는 기본구상 용역에서 비교합니다. 지난 4년의 상징을 이어 <b>민선 9기에 설계를 마치는 대표 랜드마크</b>입니다.</div>
 </div>
-<div class="note mt2" style="font-size:7.7pt;">※ 세 컨셉 모두 설계 전 구상이며 실제 지형과 다릅니다. 타워 사업비 90~99억 원 [추정]은 영동와인전망대(50m·90억 원) 기준 + 산지 반입·전기 인입 가산 · <b>완만한 데크 산책로(경관형) 300~400m, 12~20억 원 [추정]</b> (달천변).</div>
+<div class="note mt2" style="font-size:7.1pt;margin-top:1.2mm;">※ 세 컨셉 모두 설계 전 구상이며 실제 지형과 다릅니다. 타워 사업비 90~99억 원 [추정]은 영동와인전망대(50m·90억 원)의 m당 1.8억 원 × 50~55m · 강가 기초와 홍수 대비 비용은 넣지 않았으며 기본구상 용역에서 산정 [확인 필요] · <b>완만한 데크 산책로(경관형) 300~400m, 12~20억 원 [추정]</b> (달천변).</div>
 
   </div>
   <div class="foot"><span>(주)플랜컴퍼니 · 2026. 12. 27 · 군수님 보고용 · 검토안</span><span class="pn">05 / 18</span></div>
@@ -802,7 +700,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
         </tbody>
       </table>
     </div>
-    <div class="note mt2">※ 도보 시간은 직선 합 2.40km 기준 약 45분 [추정] (거점 사이는 셔틀 운행) · 보행거리는 현장 조사 후 확정<span class="nowrap"> · 바루봉 정상(183m)은</span> 외사리 108-9 일원 <b>남동 약 491m</b>의 별개 지점 · 군자산 948m.</div>
+    <div class="note mt2">※ 도보 시간은 직선 합 2.40km 기준 약 45분 [추정] (거점 사이는 셔틀 운행) · 보행거리는 현장 조사 후 확정 · <b>65m(지도 대표점 사이) · 실제 부지는 하천구역 밖에서 확정 [확인 필요]</b><span class="nowrap"> · 바루봉 정상(183m)은</span> 외사리 108-9 일원 <b>남동 약 491m</b>의 별개 지점 · 군자산 948m.</div>
   </div>
 </div>
 
@@ -1317,7 +1215,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
 
 <div class="imgfr" style="height:46mm;margin-top:4mm;">
   <img src="./v10_7_bridge_skywalk_twilight.jpg" style="object-position:50% 68%;" alt="">
-  <div class="ovl"><b>달천변 데크 · 수전교 야간 스카이워크</b> — 예상 조감도 (설계 전 구상안) · 실제 지형과 다름</div>
+  <div class="ovl"><b>새 수전교와 타워의 야간 경관</b> — 예상 조감도 (설계 전 구상안) · 실제 지형과 다름</div>
 </div>
 <div class="note mt1">※ 시범 연출(2028년 여름)의 비용과 재원은 기본구상 용역에서 정함 [확인 필요] — 01 야간경관 18억 원에서 충당하려면 조정이 안 될 때 2029년에 쓰게 됩니다 [추정].</div>
 
@@ -1341,7 +1239,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
 <div class="row">
   <div style="flex:0 0 128mm;">
     <div class="imgfr" style="height:63mm;"><img src="./v10_7_cablecar_bridge_start.jpg" style="object-position:50% 55%;" alt=""></div>
-    <div class="cap"><div class="t">군자산 케이블카 구상 — 출발 정류장(수전교 인근) <span>— 골든아워 · 노선·시설 위치 미확정</span></div><div class="ai">예상 조감도 (설계 전 구상안)<br>실제 지형과 다름</div></div>
+    <div class="cap"><div class="t">군자산 케이블카 구상 — 출발 정류장(새 수전교 앞) <span>— 골든아워 · 실제 설계 시 타워·출발역·비학산·군자산 모두 달천 동쪽 같은 측(강 미횡단) · 구상 이미지는 연출 참고 · 노선·시설 위치 미확정</span></div><div class="ai">예상 조감도 (설계 전 구상안)<br>실제 지형과 다름</div></div>
   </div>
   <div class="col grow">
     <div class="c acc-gold" style="padding:3.4mm 4.2mm 2.8mm;">
@@ -1364,6 +1262,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
         <div class="tiny" style="margin-top:1mm;">2단계 군자산 케이블카(약 3.1~4.6km) — 속리산국립공원 구역 · 삭도 2km 이상 환경영향평가 대상</div>
       </div>
       <div class="tiny" style="margin-top:3.2mm;line-height:1.5;">모노레일은 별도 거리·사업비 산정 없이 <b>구간 이동수단으로만</b> 참고 비교합니다. · 단가는 국내 산악형 준공 실적 평균 <b>223억/km</b> ~ 최근 계획 <b>541억/km</b>(문경 435억·오색 541억/km) × 거리 [추정] · 군비 부담 최소화 · 최소수입보장·채무보증 없음.</div>
+      <div class="tiny" style="margin-top:1.8mm;line-height:1.5;padding-top:1.6mm;border-top:1px solid rgba(255,255,255,.12);"><b style="color:#E4ECF5;">출발역 비교</b> — 출발역은 새 수전교 앞과 산 13-1 부근을 함께 비교 — 거리 0.77km, 사업비 약 170~420억 원 차이 [추정]</div>
     </div>
   </div>
 </div>
@@ -1387,7 +1286,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
       <div class="sm" style="font-weight:800;color:var(--gold-l);text-align:right;">840~2,030억</div>
     </div>
     <div style="display:grid;grid-template-columns:34mm 15mm 1fr 33mm;gap:2.4mm;align-items:center;margin-top:1.8mm;">
-      <div><div class="sm" style="font-weight:800;color:#fff;">비학산 경유</div><div class="tiny">국립공원 안 · 80° 굴절 [추정]</div></div>
+      <div><div class="sm" style="font-weight:800;color:#fff;">비학산 경유</div><div class="tiny">국립공원 안 · 약 76° [추정]</div></div>
       <div class="sm" style="font-weight:800;color:var(--gold-l);">4.58km</div>
       <div style="position:relative;height:6.2mm;border-radius:5px;background:rgba(255,255,255,.08);"><div style="position:absolute;left:40.8%;width:58.4%;top:0;bottom:0;border-radius:5px;background:#C9A45C;"></div></div>
       <div class="sm" style="font-weight:800;color:var(--gold-l);text-align:right;">1,020~2,480억</div>
@@ -1604,20 +1503,20 @@ html.g-locked #report-lock-btn{ display:none !important; }
   </div>
   <div class="body t30">
 
-<table class="h xs p14tbl" style="font-size:8.5pt;margin-bottom:0;">
+<table class="h xs p14tbl" style="font-size:7.9pt;margin-bottom:0;">
   <thead><tr><th style="width:84mm;">확인 항목</th><th>함께 준비할 실행 계획</th><th style="width:27mm;">확인 시점</th></tr></thead>
   <tbody>
-    <tr><td class="k"><span style="color:var(--gold-l);">토지</span> — 외사리 108-9번지 일원(괴산군 고시 제2025-90호 편입지 인접) 지분·면적·용도지역·하천구역/도로구역 저촉 여부 <b>[확인 필요]</b> · 서안 우회 구간 토지 소유·동의<b>[확인 필요]</b></td><td>토지주 동의 전 <b>'검토 구간'</b> 표기 · 구간 단위 검토 · <b>토지 제공형 민·관 매칭</b>(현물출자·장기임대·매각·공동개발)</td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027 기본구상 용역 착수 시</td></tr>
+    <tr><td class="k"><span style="color:var(--gold-l);">토지</span> — 외사리 108-9번지 일원(괴산군 공고 제2025-90호 [확인 필요] 편입지 인접) 지분·면적·용도지역·하천구역/도로구역 저촉 여부 <b>[확인 필요]</b> · 서안 우회 구간 토지 소유·동의 <b>[확인 필요]</b></td><td>토지주 동의 전 <b>'검토 구간'</b> 표기 · 구간 단위 검토 · <b>토지 제공형 민·관 매칭</b>(현물출자·장기임대·매각·공동개발)</td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027 기본구상 용역 착수 시</td></tr>
 <tr><td class="k"><span style="color:var(--gold-l);">인허가·국립공원</span> — 용도지역·생태자연도·백두대간 · 군자산 속리산국립공원 경계 <b>[확인 필요]</b></td><td>공원·백두대간 <b>중첩도를 용역 첫 과업</b>으로 지정 · 국립공원 밖 종점안까지 4개 노선 병렬 비교</td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027 기초구상</td></tr>
-<tr><td class="k"><span style="color:var(--gold-l);">하천·안전</span> — 2023년 7월 괴산댐 월류·수전교 침수 이력 · 새 수전교 바로 위 입지 · 수전교 2027.12 준공 예정</td><td><b>홍수위 · 방류 경보 연동 · 운영 중단 수위 · 대피 동선</b>을 설계 기본 조건으로 우선 반영 · 홍수기 운영 중단 원칙 · <b>2028.01 투자심사 전 선확인</b></td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027 기본구상 용역(시범 연출 전)</td></tr>
+<tr><td class="k"><span style="color:var(--gold-l);">하천·안전</span> — 2023년 7월 괴산댐 월류·수전교 침수 이력 · 새 수전교 바로 위 입지 · 수전교 2027.12 준공 예정</td><td><b>홍수위 · 방류 경보 연동 · 운영 중단 수위 · 대피 동선</b>을 설계 기본 조건으로 우선 반영 · <b>방류 경보·홍수특보 때 운영 중단 · 1층 바닥은 달천 계획홍수위보다 높게</b> · <b>2028.01 투자심사 전 선확인</b></td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027 기본구상 용역(시범 연출 전)</td></tr>
 <tr><td class="k"><span style="color:var(--gold-l);">재정·재원</span> — 군비 부담 · 외부 재원 확보 · 2027년 기금 조정 가능 여부 <b>[확인 필요]</b></td><td>국비 공모·도비 우선 검토 · <b>지방소멸대응기금 연계 가능성은 군 재정 여건에 맞춰 협의</b> · 외부 재원 여건에 따라 구간별 단계 조정 · 최소수입보장·채무보증 없음</td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027년 1분기 협의</td></tr>
 <tr><td class="k"><span style="color:var(--gold-l);">연계·심사</span> — 괴강 힐링테마파크(전망대 H=30m · 군 실천계획 110억 원) · 기존 47억 · 지방정원</td><td>기존 사업과 같은 공종·구간은 <b>도면·과업지시서 대조로 겹쳐 세지 않고</b> · 사업명·예산·일정을 나눠 투명하게 표기 · 한 사업으로 보는지 충북도에 먼저 질의</td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">사전 협의 단계</td></tr>
-<tr><td class="k"><span style="color:var(--gold-l);">수요·운영</span> — 관광객 감소 · 하동 케이블카(2.56km) 2025년 15만 명·순손실 49.3억 · 타워 조망(수전교·달천 직결, 가시권은 설계 시뮬레이션으로 확인)</td><td>20만 명은 <b>목표값</b> · 지불의사·유료 전환율 조사 · 복합 수익 · <b>일몰~22시</b> · <b>추정 필요인력 12명 수준 [추정]</b></td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027 기본구상 용역</td></tr>
+<tr><td class="k"><span style="color:var(--gold-l);">수요·운영</span> — 관광객 감소 · 하동 케이블카(2.56km) 2025년 15만 명·순손실 49.3억 · 타워 조망(수전교·달천 직결, 가시권은 설계 시뮬레이션으로 확인) · 괴산호와 군자산 쪽은 바루봉과 댐에 가릴 수 있어 시뮬레이션으로 확인(타워 꼭대기 약 162~167m로 바루봉 183m보다 낮음 [추정])</td><td>20만 명은 <b>목표값</b> · 지불의사·유료 전환율 조사 · 복합 수익 · <b>일몰~22시</b> · <b>추정 필요인력 12명 수준 [추정]</b></td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027 기본구상 용역</td></tr>
 <tr><td class="k"><span style="color:var(--gold-l);">일정</span> — 수전교 2027.12 준공 예정 · 영목항 유료 전환 <b>[확인 필요]</b></td><td>수전교는 <b>설계 반영까지만</b>, 시범 연출은 2028년 여름(비용과 재원은 기본구상 용역에서 정함 [확인 필요]) · <b>2031 개장 목표 [추정]</b> · 2028년분 투자계획 마감 2027년 6월 30일</td><td class="nowrap" style="color:var(--gold-l);font-weight:700;">2027년 1분기</td></tr>
   </tbody>
 </table>
 
-<div class="c acc-gold" style="margin-top:3.2mm;padding:3.4mm 5mm 3mm;">
+<div class="c acc-gold" style="margin-top:2.6mm;padding:3.0mm 5mm 2.6mm;">
   <div class="row" style="align-items:center;gap:5mm;">
     <div class="k1" style="white-space:nowrap;font-size:9.2pt;">군수님께<br>드리는 제안 2가지</div>
     <div style="flex:1;font-size:10.4pt;font-weight:700;color:#fff;line-height:1.62;">
@@ -1688,8 +1587,8 @@ html.g-locked #report-lock-btn{ display:none !important; }
   <div class="hd">
     <div class="hrow">
       <div class="hleft">
-        <div class="kick"><i></i>15 · GALLERY ② — TOWER B · LIGHT BRIDGE</div>
-        <h2 class="t">타워 B안 — <em>괴산 레드&amp;빛</em> · 달천 빛의 보도교</h2>
+        <div class="kick"><i></i>15 · GALLERY ② — TOWER B · DALCHEON BRIDGE LIGHT</div>
+        <h2 class="t">타워 B안 — <em>괴산 레드&amp;빛</em> · 달천의 다리 빛</h2>
       </div>
       <div class="rt">예상 조감도 (설계 전 구상안) — 실제 지형과 다름</div>
     </div>
@@ -1705,9 +1604,9 @@ html.g-locked #report-lock-btn{ display:none !important; }
     </div>
   </div>
   <div class="col grow">
-    <div class="imgfr" style="height:61mm;"><img src="./v10_7_bridge_skywalk_twilight.jpg" style="object-position:50% 15%;" alt=""></div>
-    <div class="cap"><div class="t">수전교 야간 스카이워크 <span>— 달천 빛의 보도교 · 수전교 모티프</span></div><div class="ai">예상 조감도 (설계 전 구상안)<br>실제 지형과 다름</div></div>
-    <div class="imgfr" style="height:61mm;margin-top:2.8mm;"><img src="./v10_7_tower_C_bridge_zelkova.jpg" style="object-position:50% 55%;" alt=""></div>
+    <div class="imgfr" style="height:57mm;"><img src="./v10_7_bridge_skywalk_twilight.jpg" style="object-position:50% 15%;" alt=""></div>
+    <div class="cap"><div class="t">새 수전교와 타워의 야간 경관 <span>— 새 수전교(재해복구 찻길 다리 L=169m·B=9.45m)와 타워 · 달천의 다리 빛</span></div><div class="ai">예상 조감도 (설계 전 구상안)<br>실제 지형과 다름</div></div>
+    <div class="imgfr" style="height:57mm;margin-top:2.8mm;"><img src="./v10_7_tower_C_bridge_zelkova.jpg" style="object-position:50% 55%;" alt=""></div>
     <div class="cap"><div class="t">C안 · 느티나무 에코 타워 <span>— 달천 직결 · 수변 카페</span></div><div class="ai">예상 조감도 (설계 전 구상안)<br>실제 지형과 다름</div></div>
     <div class="c acc-red" style="margin-top:2.8mm;padding:2.8mm 3.8mm 2.4mm;">
       <div class="k1" style="color:var(--red);">괴산의 붉은색 — 이미 팔리는 브랜드</div>
@@ -1719,6 +1618,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
     </div>
   </div>
 </div>
+<div class="note" style="margin-top:1.6mm;font-size:7.4pt;">※ 새 수전교는 재해복구로 다시 놓는 <b>찻길 다리(L=169m, B=9.45m)</b>입니다 — 보행 전용 다리가 아니며, 별도 보행 데크·조명을 두려면 <b>별도 비용과 도로 부서 협의 [확인 필요]</b>. 달천변 데크(완만한 산책로 300~400m, 12~20억 원 [추정])는 타워 → 수변 광장 구간입니다.</div>
 
   </div>
   <div class="foot"><span>(주)플랜컴퍼니 · 2026. 12. 27 · 군수님 보고용 · 검토안</span><span class="pn">16 / 18</span></div>
@@ -1739,7 +1639,7 @@ html.g-locked #report-lock-btn{ display:none !important; }
 
 <div class="g2c" style="gap:4.6mm;">
   <div>
-    <div class="imgfr" style="height:69mm;"><img src="./v08_four_season_flowers.jpg" style="object-position:50% 58%;" alt=""></div>
+    <div class="imgfr" style="height:69mm;"><img src="./v08_four_season_flowers.jpg" style="object-position:50% 50%;" alt=""></div>
     <div class="cap"><div class="t">사계절 꽃하천 <span>— 봄 양귀비 · 수국 · 가을 국화</span></div><div class="ai">예상 조감도 (설계 전 구상안)<br>실제 지형과 다름</div></div>
   </div>
   <div>
@@ -1848,140 +1748,6 @@ html.g-locked #report-lock-btn{ display:none !important; }
   window.addEventListener('resize', fit);
   window.addEventListener('beforeprint', function(){ if(pages) pages.style.zoom=1; });
   window.addEventListener('afterprint', fit);
-})();
-</script>
-<script id="report-lock-gate-js">
-(function(){
-  'use strict';
-  var KEY='goesan_2030_auth_v108';
-  var HASH='157b61ae6f4492e9c2fd81cd825779a6412d653afe87f15b6b42a50c5fcc8de7';
-  var root=document.documentElement;
-
-  function toHex(buf){
-    var b=new Uint8Array(buf), s='';
-    for(var i=0;i<b.length;i++){ s+=(b[i]<16?'0':'')+b[i].toString(16); }
-    return s;
-  }
-  /* crypto.subtle 을 쓸 수 없는 환경(비보안 컨텍스트)용 순수 JS SHA-256 */
-  function sha256Fallback(str){
-    var bytes=[], i, n;
-    for(n=0;n<str.length;n++){
-      var c=str.charCodeAt(n);
-      if(c<128){ bytes.push(c); }
-      else if(c<2048){ bytes.push(192|(c>>6),128|(c&63)); }
-      else { bytes.push(224|(c>>12),128|((c>>6)&63),128|(c&63)); }
-    }
-    var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,
-           0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,
-           0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,
-           0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,
-           0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,
-           0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,
-           0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,
-           0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
-    var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
-    var bitLen=bytes.length*8;
-    bytes.push(128);
-    while(bytes.length%64!==56) bytes.push(0);
-    var hi=Math.floor(bitLen/4294967296), lo=bitLen>>>0;
-    bytes.push((hi>>>24)&255,(hi>>>16)&255,(hi>>>8)&255,hi&255,(lo>>>24)&255,(lo>>>16)&255,(lo>>>8)&255,lo&255);
-    function rotr(x,k){ return (x>>>k)|(x<<(32-k)); }
-    for(var off=0; off<bytes.length; off+=64){
-      var w=new Array(64);
-      for(i=0;i<16;i++){ w[i]=((bytes[off+i*4]<<24)|(bytes[off+i*4+1]<<16)|(bytes[off+i*4+2]<<8)|bytes[off+i*4+3])>>>0; }
-      for(i=16;i<64;i++){
-        var s0=rotr(w[i-15],7)^rotr(w[i-15],18)^(w[i-15]>>>3);
-        var s1=rotr(w[i-2],17)^rotr(w[i-2],19)^(w[i-2]>>>10);
-        w[i]=(w[i-16]+s0+w[i-7]+s1)>>>0;
-      }
-      var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
-      for(i=0;i<64;i++){
-        var S1=rotr(e,6)^rotr(e,11)^rotr(e,25);
-        var ch=(e&f)^((~e)&g);
-        var t1=(h+S1+ch+K[i]+w[i])>>>0;
-        var S0=rotr(a,2)^rotr(a,13)^rotr(a,22);
-        var maj=(a&b)^(a&c)^(b&c);
-        var t2=(S0+maj)>>>0;
-        h=g; g=f; f=e; e=(d+t1)>>>0; d=c; c=b; b=a; a=(t1+t2)>>>0;
-      }
-      H[0]=(H[0]+a)>>>0; H[1]=(H[1]+b)>>>0; H[2]=(H[2]+c)>>>0; H[3]=(H[3]+d)>>>0;
-      H[4]=(H[4]+e)>>>0; H[5]=(H[5]+f)>>>0; H[6]=(H[6]+g)>>>0; H[7]=(H[7]+h)>>>0;
-    }
-    var out='';
-    for(i=0;i<8;i++){ out+=('00000000'+H[i].toString(16)).slice(-8); }
-    return out;
-  }
-  function sha256(str){
-    try{
-      if(window.crypto && window.crypto.subtle && window.TextEncoder){
-        return window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(toHex);
-      }
-    }catch(e){}
-    return Promise.resolve(sha256Fallback(str));
-  }
-
-  function unlock(focusBtn){
-    root.classList.remove('g-locked');
-    var inp=document.getElementById('rlgInput');
-    if(inp) inp.value='';
-    var err=document.getElementById('rlgErr');
-    if(err) err.hidden=true;
-    if(typeof window.__g2030Hydrate==='function'){ try{ window.__g2030Hydrate(document); }catch(e){} }
-    try{ window.dispatchEvent(new Event('resize')); }catch(e){}
-    if(focusBtn){
-      var lb=document.getElementById('report-lock-btn');
-      if(lb){ try{ lb.focus({preventScroll:true}); }catch(e){} }
-    }
-  }
-  function relock(){
-    try{ sessionStorage.removeItem(KEY); }catch(e){}
-    try{ sessionStorage.removeItem('g2030_tab'); }catch(e){}
-    location.reload();
-  }
-
-  function init(){
-    var gate=document.getElementById('report-lock-gate');
-    var lockBtn=document.getElementById('report-lock-btn');
-    if(lockBtn){ lockBtn.addEventListener('click', relock); }
-    if(!gate) return;
-    var authed=false;
-    try{ authed=(sessionStorage.getItem(KEY)==='1'); }catch(e){}
-    if(authed){ unlock(false); return; }
-    root.classList.add('g-locked');
-    var form=document.getElementById('rlgForm');
-    var input=document.getElementById('rlgInput');
-    var err=document.getElementById('rlgErr');
-    var card=gate.querySelector('.rlg-card');
-    var busy=false;
-    function fail(){
-      if(err) err.hidden=false;
-      if(card){ card.classList.remove('rlg-shake'); void card.offsetWidth; card.classList.add('rlg-shake'); }
-      if(input){ input.value=''; try{ input.focus({preventScroll:true}); }catch(e){} }
-    }
-    if(input){
-      input.addEventListener('input', function(){ if(err) err.hidden=true; });
-    }
-    if(form){
-      form.addEventListener('submit', function(ev){
-        ev.preventDefault();
-        if(busy) return;
-        var v=(input && input.value) ? String(input.value).trim() : '';
-        if(!v){ fail(); return; }
-        busy=true;
-        sha256(v).then(function(h){
-          busy=false;
-          if(h===HASH){
-            try{ sessionStorage.setItem(KEY,'1'); }catch(e){}
-            unlock(true);
-          } else { fail(); }
-        }, function(){ busy=false; fail(); });
-      });
-    }
-    if(input){ try{ input.focus({preventScroll:true}); }catch(e){} }
-  }
-
-  if(document.readyState==='loading'){ document.addEventListener('DOMContentLoaded', init); }
-  else { init(); }
 })();
 </script>
 </body>
